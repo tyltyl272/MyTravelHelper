@@ -1,0 +1,7 @@
+torch
+transformers
+huggingface_hub
+streamlit
+tiktoken
+sentencepiece
+protobuf
